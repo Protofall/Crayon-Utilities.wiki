@@ -9,6 +9,7 @@ Until I worked on my program I heard a lot of different things about Eyecatchers
 	3. Type 3 is PAL4BPP ARGB4444 and allows for a palette of 16 colours (`0.5 Bytes Per Pixel * 72 * 56 = 4 Blocks`)
 * The savefile icon and Eyecatcher **DON'T** share the same palette, they both have their own (Except for EC type 1 which isn't paletted)
 * You need to insert this mode/type value into KOS's `vmu_pkg_t`/`vmu_hdr_t` struct under the `eyecatch_type` parameter (If you have no Eyecatcher set this variable to zero)
+* KOS also requires a pointer to the Eyecatcher binary when making a savefile. If using mode/type 2 or 3, the palette and body are one binary and the palette appears **first** followed by the body.
 * Also note Each VMU has 200 Blocks (+44 if you hack it) so think about this when making your savefiles
 * The Eyecatcher appears in the bottom right corner of your savefile details on the Dreamcast BIOS menu as seen in the picture below (It might take a few seconds to load in)
 
