@@ -13,4 +13,4 @@ When making my DtexToRGBA8888 converter, there were some pieces of information t
 * To understand how the twiddling and compression effects work together, think of it this way. Each code-book entry (meta-texels) is internally twiddled, so if we have 16bpp with 4 entries (0, 1, 2, 3) the real order is (0, 2, 1, 3). The body entries themselves are also twiddled
 * You can Compress paletted textures, but how it works is a little confusing
 
-![](https://cdn.discordapp.com/attachments/537283154873024539/550660209752932374/unknown.png)
+![](https://cdn.discordapp.com/attachments/537283154873024539/557783406356725761/unknown.png)
