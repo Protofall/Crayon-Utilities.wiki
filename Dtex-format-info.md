@@ -14,3 +14,5 @@ When making my DtexToRGBA8888 converter, there were some pieces of information t
 * You can Compress paletted textures, but how it works is a little confusing
 
 ![](https://cdn.discordapp.com/attachments/537283154873024539/557783406356725761/unknown.png)
+
+* Fun fact. If you have a 16BPP texture format that only uses 4 colours, no matter what, the compressed texture will always be loss-less. Similarly a PAL8BPP texture that only uses 2 colours will always be lossless.
